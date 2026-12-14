@@ -75,6 +75,7 @@
 | [0090-subsets-ii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0135-candy) |
+| [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0238-product-of-array-except-self) |
@@ -112,6 +113,7 @@
 | [0042-trapping-rain-water](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0042-trapping-rain-water) |
 | [0151-reverse-words-in-a-string](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0165-compare-version-numbers) |
+| [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0295-find-median-from-data-stream) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -292,6 +294,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0013-roman-to-integer) |
+| [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1248-count-number-of-nice-subarrays) |
 ## Trie
 |  |
