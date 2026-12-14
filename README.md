@@ -82,6 +82,7 @@
 | [0238-product-of-array-except-self](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0485-max-consecutive-ones) |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0704-binary-search) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 ## Two Pointers
@@ -134,6 +136,7 @@
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0347-top-k-frequent-elements) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -162,6 +165,7 @@
 | [0146-lru-cache](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0460-lfu-cache) |
@@ -297,6 +301,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1248-count-number-of-nice-subarrays) |
 ## Trie
 |  |
@@ -343,6 +348,7 @@
 | ------- |
 | [0090-subsets-ii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0090-subsets-ii) |
 | [0260-single-number-iii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Prefix Sum
 |  |
