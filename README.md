@@ -70,6 +70,7 @@
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0055-jump-game) |
 | [0079-word-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0084-largest-rectangle-in-histogram) |
@@ -289,6 +290,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0994-rotting-oranges) |
 ## Dynamic Programming
@@ -373,6 +375,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Range Minimum/Maximum Query
