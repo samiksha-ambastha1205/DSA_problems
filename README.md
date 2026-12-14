@@ -76,6 +76,7 @@
 | [0090-subsets-ii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0135-candy) |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
@@ -163,6 +165,7 @@
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
@@ -179,6 +182,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -187,6 +191,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0347-top-k-frequent-elements) |
 | [0992-subarrays-with-k-different-integers](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0992-subarrays-with-k-different-integers) |
 ## Quickselect
@@ -379,4 +384,8 @@
 | [0135-candy](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0135-candy) |
 | [0678-valid-parenthesis-string](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0860-lemonade-change) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
