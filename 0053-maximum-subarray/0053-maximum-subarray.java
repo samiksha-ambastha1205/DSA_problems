@@ -1,25 +1,15 @@
 class Solution {
     public int maxSubArray(int[] nums) 
     {
-        /*int max=nums[0];
-        int current=nums[0];
+        int n = nums.length;
+        int currentSum =nums[0];
+        int maxSum=nums[0];
+        for(int i =1;i<n;i++)
+        {
+            currentSum = Math.max(nums[i],currentSum+nums[i]);
+            maxSum = Math.max(maxSum,currentSum);
+        }
+        return maxSum;
         
-        for(int i=1;i<nums.length;i++)
-        {
-            current=Math.max(nums[i],current+nums[i]);
-            max=Math.max(max,current);
-        }
-
-        return max;*/
-
-        //kadane's algorithm
-        int max= nums[0];
-        int current = nums[0];
-        for(int i =1;i<nums.length;i++)
-        {
-            current= Math.max(nums[i],current+nums[i]);
-            max = Math.max(max,current);
-        }
-        return max;
     }
 }
