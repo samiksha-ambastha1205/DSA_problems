@@ -62,6 +62,7 @@
 | [0001-two-sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0037-sudoku-solver) |
@@ -121,6 +122,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0042-trapping-rain-water) |
@@ -144,6 +146,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0217-contains-duplicate) |
