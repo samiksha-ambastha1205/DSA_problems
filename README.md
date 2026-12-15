@@ -67,6 +67,7 @@
 | [0039-combination-sum](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0053-maximum-subarray) |
@@ -292,6 +293,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0994-rotting-oranges) |
@@ -313,6 +315,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/1248-count-number-of-nice-subarrays) |
