@@ -73,6 +73,7 @@
 | [0053-maximum-subarray](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0055-jump-game) |
+| [0073-set-matrix-zeroes](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0090-subsets-ii) |
@@ -169,6 +170,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0169-majority-element) |
@@ -295,6 +297,7 @@
 | [0037-sudoku-solver](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/samiksha-ambastha1205/DSA_problems/tree/master/0994-rotting-oranges) |
 ## Dynamic Programming
